@@ -1,0 +1,7 @@
+issue_id,student_id,student_name,book_id,book_title,issue_date,due_date,return_date,fine,status
+I001,S110,Kevin George,B110,Software Engineering,16/12/2026,30/12/2026,16/12/2026,0,Returned
+I002,S101,Anu Thomas,B109,Java Programming,16/12/2026,30/12/2026,,0,Issued
+I003,S101,Anu Thomas,B108,Web Technology,16/12/2026,30/12/2026,,0,Issued
+I004,S101,Anu Thomas,B101,Python Programming,16/12/2026,30/12/2026,16/12/2026,0,Returned
+I005,S110,Kevin George,B105,Computer Networks,18/12/2026,01/01/2027,18/12/2026,0,Returned
+I006,S110,Kevin George,B109,Java Programming,18/12/2026,01/01/2027,18/12/2026,0,Returned

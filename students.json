@@ -1,0 +1,74 @@
+[
+    {
+        "student_id": "S101",
+        "name": "Anu Thomas",
+        "department": "MCA",
+        "email": "anu@example.com"
+    },
+    {
+        "student_id": "S102",
+        "name": "Rahul Kumar",
+        "department": "MCA",
+        "email": "rahul@example.com"
+    },
+    {
+        "student_id": "S103",
+        "name": "Meera Nair",
+        "department": "BCA",
+        "email": "meera@example.com"
+    },
+    {
+        "student_id": "S104",
+        "name": "Arjun Das",
+        "department": "MCA",
+        "email": "arjun@example.com"
+    },
+    {
+        "student_id": "S105",
+        "name": "Sneha Joseph",
+        "department": "BCA",
+        "email": "sneha@example.com"
+    },
+    {
+        "student_id": "S106",
+        "name": "Adithya Menon",
+        "department": "MCA",
+        "email": "adithya@example.com"
+    },
+    {
+        "student_id": "S107",
+        "name": "Nisha Raj",
+        "department": "BCA",
+        "email": "nisha@example.com"
+    },
+    {
+        "student_id": "S108",
+        "name": "Vishnu S",
+        "department": "MCA",
+        "email": "vishnu@example.com"
+    },
+    {
+        "student_id": "S109",
+        "name": "Diya Mathew",
+        "department": "BCA",
+        "email": "diya@example.com"
+    },
+    {
+        "student_id": "S110",
+        "name": "Kevin George",
+        "department": "MCA",
+        "email": "kevin@example.com"
+    },
+    {
+        "student_id": "S1104",
+        "name": "Sarah",
+        "department": "Cs",
+        "email": "Sara@gmail.com"
+    },
+    {
+        "student_id": "S134",
+        "name": "Malavika",
+        "department": "MCA",
+        "email": "malavikasajayan@gmail.com"
+    }
+]

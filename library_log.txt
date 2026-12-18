@@ -1,0 +1,14 @@
+2026-12-16 22:26:03 - Library system closed
+2026-12-16 22:27:44 - Library system closed
+2026-12-16 22:32:48 - Book B110 issued to student S110
+2026-12-16 22:33:14 - Book B110 returned by student S110
+2026-12-16 22:33:35 - Library system closed
+2026-12-16 22:38:19 - Book B109 issued to student S101
+2026-12-16 22:38:41 - Book B108 issued to student S101
+2026-12-16 22:42:27 - Book B101 issued to student S101
+2026-12-16 22:42:50 - Book B101 returned by student S101
+2026-12-18 13:04:15 - Book B105 issued to student S110
+2026-12-18 13:05:14 - Book B105 returned by student S110
+2026-12-18 13:06:01 - Library system closed
+2026-12-18 14:12:53 - Book B109 issued to student S110
+2026-12-18 14:13:35 - Book B109 returned by student S110

@@ -1,0 +1,72 @@
+[
+    {
+        "book_id": "B101",
+        "title": "Python Programming",
+        "author": "John Smith",
+        "category": "Programming",
+        "quantity": 5
+    },
+    {
+        "book_id": "B102",
+        "title": "Data Structures and Algorithms",
+        "author": "Mark Allen",
+        "category": "Computer Science",
+        "quantity": 4
+    },
+    {
+        "book_id": "B103",
+        "title": "Database Management Systems",
+        "author": "Raghu Ramakrishnan",
+        "category": "Database",
+        "quantity": 3
+    },
+    {
+        "book_id": "B104",
+        "title": "Artificial Intelligence",
+        "author": "Stuart Russell",
+        "category": "AI",
+        "quantity": 2
+    },
+    {
+        "book_id": "B105",
+        "title": "Computer Networks",
+        "author": "Andrew Tanenbaum",
+        "category": "Networking",
+        "quantity": 6
+    },
+    {
+        "book_id": "B106",
+        "title": "Operating System Concepts",
+        "author": "Abraham Silberschatz",
+        "category": "Operating Systems",
+        "quantity": 4
+    },
+    {
+        "book_id": "B107",
+        "title": "Machine Learning",
+        "author": "Tom Mitchell",
+        "category": "Machine Learning",
+        "quantity": 3
+    },
+    {
+        "book_id": "B108",
+        "title": "Web Technology",
+        "author": "Uttam K. Roy",
+        "category": "Web Development",
+        "quantity": 3
+    },
+    {
+        "book_id": "B109",
+        "title": "Java Programming",
+        "author": "Herbert Schildt",
+        "category": "Programming",
+        "quantity": 8
+    },
+    {
+        "book_id": "B110",
+        "title": "Software Engineering",
+        "author": "Ian Sommerville",
+        "category": "Software Engineering",
+        "quantity": 3
+    }
+]
